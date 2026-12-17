@@ -4020,7 +4020,16 @@ body {
 #menu,
 .wrapper.style3,
 .wrapper.style4 {
-    background: var(--burgundy);
+    background:
+        linear-gradient(
+            rgba(88, 28, 50, 0.75),
+            rgba(88, 28, 50, 0.75)
+        ),
+        url("../../images/banner.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
     color: var(--cream);
 }
 
