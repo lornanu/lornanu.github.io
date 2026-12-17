@@ -4100,3 +4100,8 @@ input[type="submit"].primary {
 input[type="submit"].primary:hover {
     background: var(--cream) !important;
     color: var(--burg)}
+	.wrapper.style1 p,
+
+.wrapper.style1 header p,
+.wrapper.style1 header.major p {
+    color: #F5EDE4;}
